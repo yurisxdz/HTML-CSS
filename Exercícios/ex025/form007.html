@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulário 7</title>
+    <style>
+        * {
+            font-family: Arial, Helvetica, sans-serif;
+        }
+    </style>
+</head>
+<body>
+    <h1>Teste de formulário</h1>
+
+    <form action="cadastro.js" method="post" autocomplete="on">
+
+        <p>
+            <label for="iest">Estado: </label>
+            <select name="estado" id="iest">
+                <option value="" selected> == Escolha == </option>
+                <optgroup label="Região Sudeste">
+                    <option value="MG">Minas Gerais</option>
+                    <option value="RJ">Rio de Janeiro</option>
+                    <option value="SP">São Paulo</option>
+                </optgroup>
+
+                <optgroup label="Região Nordeste">
+                    <option value="PE">Pernambuco</option>
+                    <option value="RN">Rio Grande do Norte</option>
+                    <option value="MA">Maranhão</option>
+                </optgroup>
+                
+            </select>
+        </p>
+
+        <p>
+            <label for="icurso">Curso: </label>
+            <input type="text" name="curso" id="icurso" list="lstcur">
+            <datalist id="lstcur">
+                <option>Administração</option>
+                <option>Analise e Desenvolvimento de Sistemas</option>
+                <option>Medicina</option>
+                <option>Gastronomia</option>
+                <option>Moda</option>
+                <option>Publicidade e Propaganda</option>
+            </datalist>
+        </p>
+
+        <p>
+            <label for="imsg">Mensagem: </label> <br>
+            <textarea name="msg" id="imsg" cols="40" rows="8" placeholder="Deixe uma mensagem!"></textarea>
+        </p>
+
+        <p>
+            <input type="submit" value="Enviar">
+            <input type="reset" value="Limpar">
+        </p>
+    </form>
+</body>
+</html>
